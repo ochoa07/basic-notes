@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    // Input and output folders
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // TypeScript → JavaScript settings
+    "target": "ES6",
+    "module": "commonjs",
+
+    // Strict type checking
+    "strict": true,
+
+    // Allow Node features like process, readline, fs, path
+    "types": ["node"],
+
+    // Avoid issues with external type packages
+    "skipLibCheck": true,
+
+    // Helpful JS output for debugging
+    "sourceMap": true,
+    "declaration": false
+  },
+
+  // Tell TypeScript where to look for .ts files
+  "include": ["src/**/*"],
+
+  // Prevent TypeScript from reading random folders
+  "exclude": ["node_modules", "dist"]
+}
